@@ -1,4 +1,4 @@
-## GitHub Configuration
+GitHub Configuration
 
 1. **Personal Access Token:**
 
