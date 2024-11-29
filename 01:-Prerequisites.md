@@ -1,6 +1,3 @@
-- **AWS Account & Permissions:** An AWS account with an IAM user possessing the `AdministratorAccess` policy. **Important:** Limit or remove these permissions after deployment for security best practices.
-- **S3 Bucket:** An S3 bucket to store Terraform state files. Note the bucket name and region.
-
 #### GitHub Configuration
 
 1. **Personal Access Token:**
