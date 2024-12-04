@@ -16,6 +16,8 @@ Essentially, the MainLayout.vue file acts as the foundation of the application, 
 
 ### Dashboard:
 
+
+
 The dashboard is the application's default page and part of MainLayout. It displays key statistics about your IVS usage over the past 24 hours. For example, you can see the total number of minutes streamed, the peak concurrent streams, and the total data transferred. This gives you a quick snapshot of your streaming activity and helps you understand how your usage is trending.
 
 The dashboard also shows your current quotas for different IVS resources, such as the number of channels you can create and the maximum concurrent streams you can have. This information is crucial for planning your streaming infrastructure and ensuring you don't exceed your limits.
