@@ -11,4 +11,5 @@
 ###   3.  **`03-awscli-web.yml`:** Deploys the IVS Inspector web application.
 **Note:** The `AWS_AMPLIFY_APP_ID` variable is automatically set by the `01-tf-amplify.yml` workflow and used by `03-awscli-web.yml`.
 
-  ![05-ClickTheRunWorkflowForEach.png](documentation/screenshots/05-ClickTheRunWorkflowForEach.png)
+
+[documentation/screenshots/05-ClickTheRunWorkflowForEach.png](documentation/screenshots/05-ClickTheRunWorkflowForEach.png)
