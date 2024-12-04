@@ -1,4 +1,4 @@
-**Trigger Workflows:**
+## **Trigger Workflows:**
 
 - Manually trigger the following GitHub Actions workflows in your repository with `Run Workflow` button, in the following order:
 
