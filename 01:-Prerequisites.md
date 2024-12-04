@@ -1,6 +1,6 @@
 GitHub Configuration
 
-1. **Personal Access Token:**
+### 1. **Personal Access Token:**
 
    - Go to your GitHub profile settings > `Developer settings` > `Personal access tokens` > `Tokens (classic)`. Quick access: https://github.com/settings/tokens
    - Generate a new token with a `repo` scope (complete control of private repositories).
@@ -10,21 +10,21 @@ GitHub Configuration
 
    ![02-AddFollowingPermissions.png](documentation/screenshots/02-AddFollowingPermissions.png)
 
-2. **Repository Workflow Permissions:**
+### 2. **Repository Workflow Permissions:**
 
    - In your IVS Inspector repository, go to `Settings` > `Actions` > `General`.
    - Under "Workflow permissions," select `Read and write permissions`.
 
    ![03-ProvideWorkflowPermissions.png](documentation/screenshots/03-ProvideWorkflowPermissions.png)
 
-3. **GitHub Environment:**
+### 3. **GitHub Environment:**
 
    - Go to your repository's `Settings` > `Environments`.
    - Create a new environment named `ivs_inspector_backend`.
 
    ![04-AddNewEnvironment.png](documentation/screenshots/04-AddNewEnvironment.png)
 
-4. **GitHub Actions Secrets:**
+### 4. **GitHub Actions Secrets:**
 
    - Navigate to IVS Inspector repository > `Settings` > `Environments`.
    - Hover and click the `ivs_inspector_backend`, which you just created at `step #3`.
