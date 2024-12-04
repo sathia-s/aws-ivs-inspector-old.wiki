@@ -12,4 +12,4 @@
 **Note:** The `AWS_AMPLIFY_APP_ID` variable is automatically set by the `01-tf-amplify.yml` workflow and used by `03-awscli-web.yml`.
 
 
-[documentation/screenshots/05-ClickTheRunWorkflowForEach.png](documentation/screenshots/05-ClickTheRunWorkflowForEach.png)
+![05-ClickTheRunWorkflowForEach.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/prerequisites_screenshots/05-ClickTheRunWorkflowForEach.png)
