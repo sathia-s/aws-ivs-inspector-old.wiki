@@ -6,23 +6,23 @@ GitHub Configuration
    - Generate a new token with a `repo` scope (complete control of private repositories).
    - Save the token securely; you'll need it for the GitHub Actions secrets.
 
-   ![01-PersonalAccessToken-using-Classic.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/screenshots/01-PersonalAccessToken-using-Classic.png)
+   ![01-PersonalAccessToken-using-Classic.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/prerequisites_screenshots/01-PersonalAccessToken-using-Classic.png)
 
-   ![02-AddFollowingPermissions.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/screenshots/02-AddFollowingPermissions.png)
+   ![02-AddFollowingPermissions.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/prerequisites_screenshots/02-AddFollowingPermissions.png)
 
 ### 2. **Repository Workflow Permissions:**
 
    - In your IVS Inspector repository, go to `Settings` > `Actions` > `General`.
    - Under "Workflow permissions," select `Read and write permissions`.
 
-   ![03-ProvideWorkflowPermissions.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/screenshots/03-ProvideWorkflowPermissions.png)
+   ![03-ProvideWorkflowPermissions.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/prerequisites_screenshots/03-ProvideWorkflowPermissions.png)
 
 ### 3. **GitHub Environment:**
 
    - Go to your repository's `Settings` > `Environments`.
    - Create a new environment named `ivs_inspector_backend`.
 
-   ![04-AddNewEnvironment.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/screenshots/04-AddNewEnvironment.png)
+   ![04-AddNewEnvironment.png](https://github.com/sathimal-aws/aws-ivs-inspector/blob/main/documentation/prerequisites_screenshots/04-AddNewEnvironment.png)
 
 ### 4. **GitHub Actions Secrets:**
 
